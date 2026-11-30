@@ -28,17 +28,17 @@
   <rect x="20" y="78" width="455" height="10" rx="5" fill="#a855f7" opacity=".1"/>
   <clipPath id="bar"><rect x="20" y="78" width="455" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect class="seg" x="20.00" y="78" width="122.75" height="10" fill="#d8b4fe" style="animation-delay:0.10s"/>
-    <rect class="seg" x="142.25" y="78" width="114.85" height="10" fill="#a855f7" style="animation-delay:0.20s"/>
-    <rect class="seg" x="256.60" y="78" width="92.72" height="10" fill="#60a5fa" style="animation-delay:0.30s"/>
-    <rect class="seg" x="348.82" y="78" width="72.46" height="10" fill="#4ade80" style="animation-delay:0.40s"/>
-    <rect class="seg" x="420.78" y="78" width="42.28" height="10" fill="#f87171" style="animation-delay:0.50s"/>
-    <rect class="seg" x="462.56" y="78" width="3.99" height="10" fill="#7c3aed" style="animation-delay:0.60s"/>
-    <rect class="seg" x="466.05" y="78" width="9.45" height="10" fill="#9a92ad" style="animation-delay:0.70s"/>
+    <rect class="seg" x="20.00" y="78" width="122.39" height="10" fill="#d8b4fe" style="animation-delay:0.10s"/>
+    <rect class="seg" x="141.89" y="78" width="114.51" height="10" fill="#a855f7" style="animation-delay:0.20s"/>
+    <rect class="seg" x="255.91" y="78" width="93.79" height="10" fill="#60a5fa" style="animation-delay:0.30s"/>
+    <rect class="seg" x="349.19" y="78" width="72.25" height="10" fill="#4ade80" style="animation-delay:0.40s"/>
+    <rect class="seg" x="420.94" y="78" width="42.15" height="10" fill="#f87171" style="animation-delay:0.50s"/>
+    <rect class="seg" x="462.60" y="78" width="3.98" height="10" fill="#7c3aed" style="animation-delay:0.60s"/>
+    <rect class="seg" x="466.08" y="78" width="9.42" height="10" fill="#9a92ad" style="animation-delay:0.70s"/>
   </g>
-  <g class="row mono" font-size="12.5" style="animation-delay:0.20s"><rect x="20" y="117" width="9" height="9" rx="2" fill="#d8b4fe"/><text x="37" y="126" class="txt">TypeScript</text><text x="230" y="126" class="dim" text-anchor="end">26.9%</text></g>
+  <g class="row mono" font-size="12.5" style="animation-delay:0.20s"><rect x="20" y="117" width="9" height="9" rx="2" fill="#d8b4fe"/><text x="37" y="126" class="txt">TypeScript</text><text x="230" y="126" class="dim" text-anchor="end">26.8%</text></g>
   <g class="row mono" font-size="12.5" style="animation-delay:0.28s"><rect x="252" y="117" width="9" height="9" rx="2" fill="#a855f7"/><text x="269" y="126" class="txt">Java</text><text x="462" y="126" class="dim" text-anchor="end">25.1%</text></g>
-  <g class="row mono" font-size="12.5" style="animation-delay:0.36s"><rect x="20" y="147" width="9" height="9" rx="2" fill="#60a5fa"/><text x="37" y="156" class="txt">Python</text><text x="230" y="156" class="dim" text-anchor="end">20.3%</text></g>
+  <g class="row mono" font-size="12.5" style="animation-delay:0.36s"><rect x="20" y="147" width="9" height="9" rx="2" fill="#60a5fa"/><text x="37" y="156" class="txt">Python</text><text x="230" y="156" class="dim" text-anchor="end">20.5%</text></g>
   <g class="row mono" font-size="12.5" style="animation-delay:0.44s"><rect x="252" y="147" width="9" height="9" rx="2" fill="#4ade80"/><text x="269" y="156" class="txt">C#</text><text x="462" y="156" class="dim" text-anchor="end">15.8%</text></g>
   <g class="row mono" font-size="12.5" style="animation-delay:0.52s"><rect x="20" y="177" width="9" height="9" rx="2" fill="#f87171"/><text x="37" y="186" class="txt">Vue</text><text x="230" y="186" class="dim" text-anchor="end">9.2%</text></g>
   <g class="row mono" font-size="12.5" style="animation-delay:0.60s"><rect x="252" y="177" width="9" height="9" rx="2" fill="#7c3aed"/><text x="269" y="186" class="txt">Rust</text><text x="462" y="186" class="dim" text-anchor="end">0.8%</text></g>
