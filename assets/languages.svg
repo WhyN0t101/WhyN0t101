@@ -28,12 +28,12 @@
   <rect x="20" y="78" width="455" height="10" rx="5" fill="#a855f7" opacity=".1"/>
   <clipPath id="bar"><rect x="20" y="78" width="455" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect class="seg" x="20.00" y="78" width="114.95" height="10" fill="#d8b4fe" style="animation-delay:0.10s"/>
-    <rect class="seg" x="134.45" y="78" width="107.55" height="10" fill="#a855f7" style="animation-delay:0.20s"/>
-    <rect class="seg" x="241.50" y="78" width="88.09" height="10" fill="#60a5fa" style="animation-delay:0.30s"/>
-    <rect class="seg" x="329.10" y="78" width="67.87" height="10" fill="#4ade80" style="animation-delay:0.40s"/>
-    <rect class="seg" x="396.47" y="78" width="39.61" height="10" fill="#f87171" style="animation-delay:0.50s"/>
-    <rect class="seg" x="435.58" y="78" width="31.39" height="10" fill="#7c3aed" style="animation-delay:0.60s"/>
+    <rect class="seg" x="20.00" y="78" width="115.00" height="10" fill="#d8b4fe" style="animation-delay:0.10s"/>
+    <rect class="seg" x="134.50" y="78" width="107.60" height="10" fill="#a855f7" style="animation-delay:0.20s"/>
+    <rect class="seg" x="241.60" y="78" width="88.13" height="10" fill="#60a5fa" style="animation-delay:0.30s"/>
+    <rect class="seg" x="329.23" y="78" width="67.90" height="10" fill="#4ade80" style="animation-delay:0.40s"/>
+    <rect class="seg" x="396.63" y="78" width="39.63" height="10" fill="#f87171" style="animation-delay:0.50s"/>
+    <rect class="seg" x="435.75" y="78" width="31.22" height="10" fill="#7c3aed" style="animation-delay:0.60s"/>
     <rect class="seg" x="466.47" y="78" width="9.03" height="10" fill="#9a92ad" style="animation-delay:0.70s"/>
   </g>
   <g class="row mono" font-size="12.5" style="animation-delay:0.20s"><rect x="20" y="117" width="9" height="9" rx="2" fill="#d8b4fe"/><text x="37" y="126" class="txt">TypeScript</text><text x="230" y="126" class="dim" text-anchor="end">25.2%</text></g>
