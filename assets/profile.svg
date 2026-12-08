@@ -318,8 +318,8 @@
   <circle cx="54" cy="18" r="5" fill="#28c840" opacity=".85"/>
   <text x="72" y="22.5" class="mono faint" font-size="12">tiago@<tspan class="soft">whyn0t101</tspan>: ~/stats</text>
   <text x="20" y="62" class="mono" font-size="13"><tspan class="faint">$ </tspan><tspan class="txt">gh stats --user whyn0t101</tspan></text>
-  <g class="row mono" font-size="12.5" style="animation-delay:7.87s"><text x="20" y="90" class="dim">contributions</text><text x="134" y="90" class="faint">last year</text><text x="248" y="90" class="soft" text-anchor="end" font-weight="600">769</text></g>
-  <g class="row mono" font-size="12.5" style="animation-delay:7.95s"><text x="20" y="109" class="dim">commits</text><text x="134" y="109" class="faint">last year</text><text x="248" y="109" class="soft" text-anchor="end" font-weight="600">750</text></g>
+  <g class="row mono" font-size="12.5" style="animation-delay:7.87s"><text x="20" y="90" class="dim">contributions</text><text x="134" y="90" class="faint">last year</text><text x="248" y="90" class="soft" text-anchor="end" font-weight="600">1,636</text></g>
+  <g class="row mono" font-size="12.5" style="animation-delay:7.95s"><text x="20" y="109" class="dim">commits</text><text x="134" y="109" class="faint">last year</text><text x="248" y="109" class="soft" text-anchor="end" font-weight="600">1,617</text></g>
   <g class="row mono" font-size="12.5" style="animation-delay:8.03s"><text x="20" y="128" class="dim">pull requests</text><text x="134" y="128" class="faint">all time</text><text x="248" y="128" class="soft" text-anchor="end" font-weight="600">14</text></g>
   <g class="row mono" font-size="12.5" style="animation-delay:8.11s"><text x="20" y="147" class="dim">issues</text><text x="134" y="147" class="faint">all time</text><text x="248" y="147" class="soft" text-anchor="end" font-weight="600">0</text></g>
   <g class="row mono" font-size="12.5" style="animation-delay:8.19s"><text x="20" y="166" class="dim">contributed to</text><text x="134" y="166" class="faint">repos</text><text x="248" y="166" class="soft" text-anchor="end" font-weight="600">1</text></g>
@@ -332,16 +332,16 @@
   <rect class="bar" x="281.78" y="194.00" width="2.69" height="2.00" rx="1" fill="#a855f7" opacity="0.18" style="animation-delay:8.04s"/>
   <rect class="bar" x="285.67" y="194.00" width="2.69" height="2.00" rx="1" fill="#a855f7" opacity="0.18" style="animation-delay:8.05s"/>
   <rect class="bar" x="289.55" y="194.00" width="2.69" height="2.00" rx="1" fill="#a855f7" opacity="0.18" style="animation-delay:8.06s"/>
-  <rect class="bar" x="293.44" y="192.34" width="2.69" height="3.66" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.08s"/>
+  <rect class="bar" x="293.44" y="193.04" width="2.69" height="2.96" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.08s"/>
   <rect class="bar" x="297.33" y="194.00" width="2.69" height="2.00" rx="1" fill="#a855f7" opacity="0.18" style="animation-delay:8.09s"/>
   <rect class="bar" x="301.22" y="194.00" width="2.69" height="2.00" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.10s"/>
-  <rect class="bar" x="305.11" y="192.75" width="2.69" height="3.25" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.11s"/>
-  <rect class="bar" x="309.00" y="192.34" width="2.69" height="3.66" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.12s"/>
-  <rect class="bar" x="312.88" y="187.47" width="2.69" height="8.53" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.14s"/>
-  <rect class="bar" x="316.77" y="193.56" width="2.69" height="2.44" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.15s"/>
+  <rect class="bar" x="305.11" y="193.38" width="2.69" height="2.62" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.11s"/>
+  <rect class="bar" x="309.00" y="192.86" width="2.69" height="3.14" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.12s"/>
+  <rect class="bar" x="312.88" y="188.68" width="2.69" height="7.32" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.14s"/>
+  <rect class="bar" x="316.77" y="193.91" width="2.69" height="2.09" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.15s"/>
   <rect class="bar" x="320.66" y="194.00" width="2.69" height="2.00" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.16s"/>
-  <rect class="bar" x="324.55" y="191.94" width="2.69" height="4.06" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.17s"/>
-  <rect class="bar" x="328.44" y="193.16" width="2.69" height="2.84" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.18s"/>
+  <rect class="bar" x="324.55" y="193.21" width="2.69" height="2.79" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.17s"/>
+  <rect class="bar" x="328.44" y="194.00" width="2.69" height="2.00" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.18s"/>
   <rect class="bar" x="332.33" y="194.00" width="2.69" height="2.00" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.20s"/>
   <rect class="bar" x="336.22" y="194.00" width="2.69" height="2.00" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.21s"/>
   <rect class="bar" x="340.10" y="194.00" width="2.69" height="2.00" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.22s"/>
@@ -373,13 +373,13 @@
   <rect class="bar" x="441.20" y="194.00" width="2.69" height="2.00" rx="1" fill="#a855f7" opacity="0.18" style="animation-delay:8.53s"/>
   <rect class="bar" x="445.09" y="194.00" width="2.69" height="2.00" rx="1" fill="#a855f7" opacity="0.18" style="animation-delay:8.54s"/>
   <rect class="bar" x="448.98" y="194.00" width="2.69" height="2.00" rx="1" fill="#a855f7" opacity="0.18" style="animation-delay:8.56s"/>
-  <rect class="bar" x="452.87" y="171.23" width="2.69" height="24.77" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.57s"/>
-  <rect class="bar" x="456.76" y="154.17" width="2.69" height="41.83" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.58s"/>
-  <rect class="bar" x="460.65" y="170.41" width="2.69" height="25.59" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.59s"/>
-  <rect class="bar" x="464.53" y="148.08" width="2.69" height="47.92" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.60s"/>
+  <rect class="bar" x="452.87" y="174.90" width="2.69" height="21.10" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.57s"/>
+  <rect class="bar" x="456.76" y="160.26" width="2.69" height="35.74" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.58s"/>
+  <rect class="bar" x="460.65" y="174.21" width="2.69" height="21.79" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.59s"/>
+  <rect class="bar" x="464.53" y="156.42" width="2.69" height="39.58" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.60s"/>
   <rect class="bar" x="468.42" y="90.00" width="2.69" height="106.00" rx="1" fill="#d8b4fe" opacity="0.9" style="animation-delay:8.62s"/>
-  <rect class="bar" x="472.31" y="177.72" width="2.69" height="18.28" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.63s"/>
-  <text x="475" y="212" class="mono faint" font-size="10.5" text-anchor="end">peak 261/wk</text>
+  <rect class="bar" x="472.31" y="172.29" width="2.69" height="23.71" rx="1" fill="#a855f7" opacity="0.9" style="animation-delay:8.63s"/>
+  <text x="475" y="212" class="mono faint" font-size="10.5" text-anchor="end">peak 608/wk</text>
 </svg>
 
   <svg x="612.0" y="1014" width="540.0" height="250.9090909090909" viewBox="0 0 495 230">
