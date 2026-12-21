@@ -318,8 +318,8 @@
   <circle cx="54" cy="18" r="5" fill="#28c840" opacity=".85"/>
   <text x="72" y="22.5" class="mono faint" font-size="12">tiago@<tspan class="soft">whyn0t101</tspan>: ~/stats</text>
   <text x="20" y="62" class="mono" font-size="13"><tspan class="faint">$ </tspan><tspan class="txt">gh stats --user whyn0t101</tspan></text>
-  <g class="row mono" font-size="12.5" style="animation-delay:7.87s"><text x="20" y="90" class="dim">contributions</text><text x="134" y="90" class="faint">last year</text><text x="248" y="90" class="soft" text-anchor="end" font-weight="600">1,630</text></g>
-  <g class="row mono" font-size="12.5" style="animation-delay:7.95s"><text x="20" y="109" class="dim">commits</text><text x="134" y="109" class="faint">last year</text><text x="248" y="109" class="soft" text-anchor="end" font-weight="600">1,611</text></g>
+  <g class="row mono" font-size="12.5" style="animation-delay:7.87s"><text x="20" y="90" class="dim">contributions</text><text x="134" y="90" class="faint">last year</text><text x="248" y="90" class="soft" text-anchor="end" font-weight="600">1,628</text></g>
+  <g class="row mono" font-size="12.5" style="animation-delay:7.95s"><text x="20" y="109" class="dim">commits</text><text x="134" y="109" class="faint">last year</text><text x="248" y="109" class="soft" text-anchor="end" font-weight="600">1,609</text></g>
   <g class="row mono" font-size="12.5" style="animation-delay:8.03s"><text x="20" y="128" class="dim">pull requests</text><text x="134" y="128" class="faint">all time</text><text x="248" y="128" class="soft" text-anchor="end" font-weight="600">14</text></g>
   <g class="row mono" font-size="12.5" style="animation-delay:8.11s"><text x="20" y="147" class="dim">issues</text><text x="134" y="147" class="faint">all time</text><text x="248" y="147" class="soft" text-anchor="end" font-weight="600">0</text></g>
   <g class="row mono" font-size="12.5" style="animation-delay:8.19s"><text x="20" y="166" class="dim">contributed to</text><text x="134" y="166" class="faint">repos</text><text x="248" y="166" class="soft" text-anchor="end" font-weight="600">1</text></g>
